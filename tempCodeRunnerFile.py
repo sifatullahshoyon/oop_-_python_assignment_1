@@ -1,0 +1,2 @@
+
+    print(spaces + stars)
